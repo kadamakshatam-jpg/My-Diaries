@@ -80,6 +80,10 @@ export default async function FortPage({ params }: { params: Promise<{ slug: str
 
   const theme = THEMES[fort.theme] ?? THEMES.royal;
   const keeper = await isAdmin();
+  // Printed on the page: every photograph the keeper added travels with the diary.
+  const keeperPhotos = fort.gallery.filter((item) =>
+    (item.credit ?? "").startsWith("Uploaded by the keeper")
+  );
   const all = await getForts();
   const nearby = all
     .filter((f) => f.slug !== fort.slug)
@@ -184,6 +188,57 @@ export default async function FortPage({ params }: { params: Promise<{ slug: str
 
       {keeper && <KeeperDesk slug={fort.slug} name={fort.name} />}
 
+      {/* ---------------- THE KEEPER'S SCRAPBOOK (first thing after the cover) ---------------- */}
+      {(keeper || keeperPhotos.length > 0) && (
+      <section
+        id="scrapbook"
+        className="scroll-mt-28 border-y px-4 py-16 sm:px-6 lg:px-10"
+        style={{ borderColor: `${theme.light}22`, backgroundColor: theme.page }}
+      >
+        <div className="mx-auto max-w-[1300px]">
+          <Reveal>
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p
+                  className="font-display text-[0.58rem] uppercase tracking-[0.3em]"
+                  style={{ color: theme.light }}
+                >
+                  Pasted, not printed
+                </p>
+                <h2 className="mt-3 font-display text-3xl tracking-[0.06em] text-parchment sm:text-4xl">
+                  My photographs
+                </h2>
+                <p className="mt-3 max-w-2xl font-body text-[1.02rem] leading-relaxed text-parchment/60">
+                  Every print I carry home from {fort.name} is taped into this album — crooked
+                  corners, handwriting under each one, and a wax seal on the ones I would save from
+                  a fire. A photograph appears here the moment I add it. Click one to turn its page.
+                </p>
+              </div>
+              {keeper && (
+                <Link
+                  href={`/admin/fort/${fort.slug}`}
+                  className="btn btn-ghost shrink-0 self-start sm:self-auto"
+                >
+                  Add a photograph
+                </Link>
+              )}
+            </div>
+          </Reveal>
+          <Reveal delay={90}>
+            <div className="mt-9">
+              <Scrapbook
+                items={fort.gallery}
+                fortName={fort.name}
+                slug={fort.slug}
+                accent={theme.light}
+                canEdit={keeper}
+              />
+            </div>
+          </Reveal>
+        </div>
+      </section>
+      )}
+
       {/* ---------------- CHAPTER INDEX ---------------- */}
       <nav
         aria-label="Chapter sections"
@@ -192,11 +247,11 @@ export default async function FortPage({ params }: { params: Promise<{ slug: str
       >
         <div className="mx-auto flex max-w-[1300px] items-center gap-7 overflow-x-auto px-6 py-3 lg:px-10">
           {[
+            ["#scrapbook", "My Photographs"],
             ["#chronicle", "The Chronicle"],
             ["#timeline", "Timeline"],
             ["#ground", "The Ground"],
             ["#gallery", "Gallery"],
-            ["#scrapbook", "Scrapbook"],
             ["#memory", "Memory Chapter"],
             ["#tour", "Virtual Tour"],
           ].map(([href, label]) => (
@@ -489,58 +544,12 @@ export default async function FortPage({ params }: { params: Promise<{ slug: str
             </h2>
             <p className="mt-3 max-w-2xl font-body text-[1.02rem] leading-relaxed text-parchment/60">
               Archive photographs of the fort, each credited to its source. The keeper&apos;s own
-              photographs and videos sit alongside them once uploaded.
+              photographs are taped into the album at the top of this page.
             </p>
           </Reveal>
           <div className="mt-9">
             <Gallery items={fort.gallery} fortName={fort.name} />
           </div>
-        </div>
-      </section>
-
-      {/* ---------------- SCRAPBOOK ---------------- */}
-      <section
-        id="scrapbook"
-        className="scroll-mt-28 border-t px-4 py-20 sm:px-6 lg:px-10"
-        style={{ borderColor: `${theme.light}22`, backgroundColor: theme.page }}
-      >
-        <div className="mx-auto max-w-[1300px]">
-          <Reveal>
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <p
-                  className="font-display text-[0.58rem] uppercase tracking-[0.3em]"
-                  style={{ color: theme.light }}
-                >
-                  Pasted, not printed
-                </p>
-                <h2 className="mt-3 font-display text-3xl tracking-[0.06em] text-parchment sm:text-4xl">
-                  The keeper&apos;s scrapbook
-                </h2>
-                <p className="mt-3 max-w-2xl font-body text-[1.02rem] leading-relaxed text-parchment/60">
-                  My own photographs, taped into the diary — crooked corners, handwriting under
-                  each print, and a wax seal on the ones I would save from a fire. Turn the pages
-                  by clicking a photograph.
-                </p>
-              </div>
-              <Link
-                href={`/admin/fort/${fort.slug}`}
-                className="btn btn-ghost shrink-0 self-start sm:self-auto"
-              >
-                Add a photograph
-              </Link>
-            </div>
-          </Reveal>
-          <Reveal delay={90}>
-            <div className="mt-9">
-              <Scrapbook
-                items={fort.gallery}
-                fortName={fort.name}
-                slug={fort.slug}
-                accent={theme.light}
-              />
-            </div>
-          </Reveal>
         </div>
       </section>
 

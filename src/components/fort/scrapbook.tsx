@@ -31,11 +31,14 @@ export default function Scrapbook({
   fortName,
   slug,
   accent,
+  canEdit = false,
 }: {
   items: MediaItem[];
   fortName: string;
   slug: string;
   accent: string;
+  /** Only the signed-in keeper sees the empty slots that lead to the desk. */
+  canEdit?: boolean;
 }) {
   const keeperItems = useMemo(() => items.filter(isKeeper), [items]);
   const [seed, setSeed] = useState(0);
@@ -175,7 +178,9 @@ export default function Scrapbook({
           })}
 
           {/* open slots — always room for the next print */}
-          {(keeperItems.length
+          {!canEdit
+            ? []
+            : (keeperItems.length
             ? [
                 {
                   title: "Tape a photograph here",
