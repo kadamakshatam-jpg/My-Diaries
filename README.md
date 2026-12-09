@@ -83,8 +83,13 @@ including every memory and upload.
 **On a read-only host such as Vercel (hosted storage)**
 
 A serverless filesystem cannot keep uploads, so the diary and every print go to object storage
-instead. Create a free Supabase project, then set two environment variables (locally in `.env`,
-and in Vercel → Settings → Environment Variables):
+instead. The preferred store is the project's own **Vercel Blob** store, which needs a single
+variable, `BLOB_READ_WRITE_TOKEN`; `vercel storage create <name> --type blob` followed by
+`vercel storage connect <name>` sets it on the project for you.
+
+A free Supabase project also works, if you would rather keep storage outside Vercel — set two
+environment variables instead (locally in `.env`, and in Vercel → Settings → Environment
+Variables):
 
 | Variable | Value |
 | --- | --- |
@@ -96,8 +101,16 @@ On first use the app creates its own buckets, `diary-doc` (the JSON document) an
 `/api/files/<name>`, exactly as they are locally, and there is no cap on how many prints the
 keeper adds beyond the 40 MB per-file limit.
 
-Without those two variables and without a writable disk, the site still renders every chapter
-from the seed catalogue, but the Keeper's Desk refuses to save rather than pretending to.
+Without hosted storage and without a writable disk, the site still renders every chapter from
+the seed catalogue, but the Keeper's Desk refuses to save rather than pretending to.
+
+**Adding your own photographs**
+
+Sign in at `/admin/login`, open any fort and a *Keeper's desk* bar appears under its cover
+photograph: **Add photographs** (with a caption, the day you stood there, and a wax-seal
+favourite) and **Replace cover photograph**. Photographs are shrunk in the browser before they
+are sent, appear on the page immediately, and stay there — no code change is ever needed.
+Removing prints, editing chapters and tour stops live in the full desk at `/admin/fort/<slug>`.
 
 ---
 
