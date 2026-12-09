@@ -25,6 +25,27 @@ export const SUPABASE_ENABLED = Boolean(
 
 let writeQueue: Promise<unknown> = Promise.resolve();
 
+/**
+ * Serverless hosts (Vercel, Workers) mount a read-only filesystem, so the diary
+ * cannot be written to disk there. The site must still render from the seeded
+ * chapters instead of failing every request, and edits must fail loudly rather
+ * than pretend to save.
+ */
+export const READ_ONLY_HOST = process.env.VERCEL === "1" || process.env.MFD_READ_ONLY === "1";
+
+let diskWritable: boolean | null = READ_ONLY_HOST ? false : null;
+
+async function canWriteDisk() {
+  if (diskWritable !== null) return diskWritable;
+  try {
+    await fs.mkdir(DATA_DIR, { recursive: true });
+    diskWritable = true;
+  } catch {
+    diskWritable = false;
+  }
+  return diskWritable;
+}
+
 function freshDb(): MuseumDB {
   return {
     version: 1,
@@ -37,24 +58,38 @@ function freshDb(): MuseumDB {
 }
 
 async function ensureFile() {
-  await fs.mkdir(DATA_DIR, { recursive: true });
   try {
     await fs.access(DB_PATH);
+    return;
   } catch {
+    // No diary on disk yet: write the seeded one, or fall through when read-only.
+  }
+  try {
     await fs.writeFile(DB_PATH, JSON.stringify(freshDb(), null, 2), "utf8");
+  } catch {
+    diskWritable = false;
   }
 }
 
 export async function readDb(): Promise<MuseumDB> {
-  await ensureFile();
-  const raw = await fs.readFile(DB_PATH, "utf8");
-  const parsed = JSON.parse(raw) as MuseumDB;
-  if (!Array.isArray(parsed.forts)) return freshDb();
-  return parsed;
+  if (!(await canWriteDisk())) return freshDb();
+  try {
+    await ensureFile();
+    const raw = await fs.readFile(DB_PATH, "utf8");
+    const parsed = JSON.parse(raw) as MuseumDB;
+    if (!Array.isArray(parsed.forts)) return freshDb();
+    return parsed;
+  } catch {
+    return freshDb();
+  }
 }
 
 async function writeDb(db: MuseumDB) {
-  await fs.mkdir(DATA_DIR, { recursive: true });
+  if (!(await canWriteDisk())) {
+    throw new Error(
+      "The diary is read-only on this host: its pages are stored on a read-only filesystem. Run the site locally to make edits, or give it hosted storage."
+    );
+  }
   const tmp = DB_PATH + ".tmp";
   await fs.writeFile(tmp, JSON.stringify(db, null, 2), "utf8");
   await fs.rename(tmp, DB_PATH);
@@ -293,6 +328,9 @@ export async function getStats() {
 }
 
 export async function saveUpload(file: File): Promise<string> {
+  if (!(await canWriteDisk())) {
+    throw new Error("This deployment cannot store uploads: its filesystem is read-only.");
+  }
   await fs.mkdir(UPLOAD_DIR, { recursive: true });
   const ext = (path.extname(file.name) || "").toLowerCase().slice(0, 8);
   const safeExt = /^\.(jpe?g|png|webp|gif|mp4|webm|mov|m4v|mp3|m4a|wav|ogg)$/.test(ext) ? ext : "";
