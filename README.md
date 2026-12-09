@@ -67,7 +67,10 @@ Every field on a public page comes from this database, so nothing needs editing 
 
 ## Data and persistence
 
-The diary is a server-side JSON document plus an upload folder, not browser storage:
+The diary is a server-side JSON document plus an upload folder, not browser storage. Where it
+lives depends on the host:
+
+**On your own machine (no extra setup)**
 
 ```
 .data/museum.json     the whole diary (forts, memories, tour stops, settings)
@@ -77,11 +80,24 @@ The diary is a server-side JSON document plus an upload folder, not browser stor
 Both are git-ignored. **Back them up by copying `.data/`** — that is the complete museum,
 including every memory and upload.
 
-This means the app needs a host with a persistent disk (a VPS, Railway, Render, Fly.io with a
-volume, Docker with a mounted volume, or your own machine). On a serverless platform such as
-Vercel the filesystem is ephemeral; to deploy there, move `src/lib/store.ts` onto a hosted
-Postgres/Supabase table and object storage — the rest of the app only talks to the functions
-in that one file.
+**On a read-only host such as Vercel (hosted storage)**
+
+A serverless filesystem cannot keep uploads, so the diary and every print go to object storage
+instead. Create a free Supabase project, then set two environment variables (locally in `.env`,
+and in Vercel → Settings → Environment Variables):
+
+| Variable | Value |
+| --- | --- |
+| `SUPABASE_URL` | Project URL, e.g. `https://abcd.supabase.co` |
+| `SUPABASE_SERVICE_ROLE_KEY` | The project's **service_role** key (server only — never expose it to the browser) |
+
+On first use the app creates its own buckets, `diary-doc` (the JSON document) and
+`diary-media` (photographs and videos), so there is no SQL to run. Uploads are served through
+`/api/files/<name>`, exactly as they are locally, and there is no cap on how many prints the
+keeper adds beyond the 40 MB per-file limit.
+
+Without those two variables and without a writable disk, the site still renders every chapter
+from the seed catalogue, but the Keeper's Desk refuses to save rather than pretending to.
 
 ---
 

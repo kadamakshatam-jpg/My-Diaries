@@ -2,6 +2,7 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { SEED_FORTS } from "@/data/forts";
+import { getRemoteFile, putRemoteFile, readRemoteDoc, REMOTE_ENABLED, writeRemoteDoc } from "@/lib/remote";
 import type { Fort, Landmark, MediaItem, Memory, SiteStats } from "@/lib/types";
 
 export type FortInput = Partial<Omit<Fort, "id" | "slug">> & { name: string };
@@ -19,9 +20,11 @@ const DATA_DIR = path.join(process.cwd(), ".data");
 const DB_PATH = path.join(DATA_DIR, "museum.json");
 export const UPLOAD_DIR = path.join(DATA_DIR, "uploads");
 
-export const SUPABASE_ENABLED = Boolean(
-  process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY
-);
+export const SUPABASE_ENABLED = REMOTE_ENABLED;
+
+/** A short per-instance cache keeps one object download from serving every request. */
+let remoteCache: { db: MuseumDB; at: number } | null = null;
+const REMOTE_CACHE_MS = 15_000;
 
 let writeQueue: Promise<unknown> = Promise.resolve();
 
@@ -72,6 +75,15 @@ async function ensureFile() {
 }
 
 export async function readDb(): Promise<MuseumDB> {
+  if (REMOTE_ENABLED) {
+    if (remoteCache && Date.now() - remoteCache.at < REMOTE_CACHE_MS) return remoteCache.db;
+    const doc = await readRemoteDoc<MuseumDB>();
+    if (doc && Array.isArray(doc.forts)) {
+      remoteCache = { db: doc, at: Date.now() };
+      return doc;
+    }
+    return freshDb();
+  }
   if (!(await canWriteDisk())) return freshDb();
   try {
     await ensureFile();
@@ -85,6 +97,11 @@ export async function readDb(): Promise<MuseumDB> {
 }
 
 async function writeDb(db: MuseumDB) {
+  if (REMOTE_ENABLED) {
+    await writeRemoteDoc(db);
+    remoteCache = { db, at: Date.now() };
+    return;
+  }
   if (!(await canWriteDisk())) {
     throw new Error(
       "The diary is read-only on this host: its pages are stored on a read-only filesystem. Run the site locally to make edits, or give it hosted storage."
@@ -327,26 +344,55 @@ export async function getStats() {
   return computeStats(await getForts(true));
 }
 
+const EXT_TYPES: Record<string, string> = {
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".png": "image/png",
+  ".webp": "image/webp",
+  ".gif": "image/gif",
+  ".mp4": "video/mp4",
+  ".webm": "video/webm",
+  ".mov": "video/quicktime",
+  ".m4v": "video/mp4",
+  ".mp3": "audio/mpeg",
+  ".m4a": "audio/mp4",
+  ".wav": "audio/wav",
+  ".ogg": "audio/ogg",
+};
+
 export async function saveUpload(file: File): Promise<string> {
-  if (!(await canWriteDisk())) {
-    throw new Error("This deployment cannot store uploads: its filesystem is read-only.");
-  }
-  await fs.mkdir(UPLOAD_DIR, { recursive: true });
   const ext = (path.extname(file.name) || "").toLowerCase().slice(0, 8);
   const safeExt = /^\.(jpe?g|png|webp|gif|mp4|webm|mov|m4v|mp3|m4a|wav|ogg)$/.test(ext) ? ext : "";
   const name = `${Date.now()}-${crypto.randomBytes(4).toString("hex")}${safeExt}`;
   const buffer = Buffer.from(await file.arrayBuffer());
+
+  if (REMOTE_ENABLED) {
+    const contentType = file.type || EXT_TYPES[safeExt] || "application/octet-stream";
+    await putRemoteFile(name, new Uint8Array(buffer), contentType);
+    return `/api/files/${name}`;
+  }
+
+  if (!(await canWriteDisk())) {
+    throw new Error("This deployment cannot store uploads: its filesystem is read-only.");
+  }
+  await fs.mkdir(UPLOAD_DIR, { recursive: true });
   await fs.writeFile(path.join(UPLOAD_DIR, name), buffer);
   return `/api/files/${name}`;
 }
 
 export async function readUpload(name: string) {
   const safe = path.basename(name);
+
+  if (REMOTE_ENABLED) {
+    const file = await getRemoteFile(safe);
+    return file ? { data: file.data, name: safe, contentType: file.contentType } : null;
+  }
+
   const full = path.join(UPLOAD_DIR, safe);
   if (!full.startsWith(UPLOAD_DIR)) return null;
   try {
     const data = await fs.readFile(full);
-    return { data, name: safe };
+    return { data, name: safe, contentType: undefined as string | undefined };
   } catch {
     return null;
   }

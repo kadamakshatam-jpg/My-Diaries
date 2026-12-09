@@ -28,7 +28,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ nam
   const ext = name.slice(name.lastIndexOf(".")).toLowerCase();
   return new NextResponse(new Uint8Array(file.data), {
     headers: {
-      "content-type": TYPES[ext] ?? "application/octet-stream",
+      "content-type": TYPES[ext] || file.contentType || "application/octet-stream",
       "cache-control": "public, max-age=31536000, immutable",
       "x-content-type-options": "nosniff",
     },
