@@ -3,11 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Gallery from "@/components/fort/gallery";
+import KeeperDesk from "@/components/fort/keeper-desk";
 import Scrapbook from "@/components/fort/scrapbook";
 import Reveal from "@/components/reveal";
 import FortTour from "@/components/tour/fort-tour";
 import { Ornament } from "@/components/ui";
 import { getFort, getForts } from "@/lib/store";
+import { isAdmin } from "@/lib/auth";
 import { CATEGORY_LABELS, type Fort } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -77,6 +79,7 @@ export default async function FortPage({ params }: { params: Promise<{ slug: str
   if (!fort || fort.status === "draft") notFound();
 
   const theme = THEMES[fort.theme] ?? THEMES.royal;
+  const keeper = await isAdmin();
   const all = await getForts();
   const nearby = all
     .filter((f) => f.slug !== fort.slug)
@@ -178,6 +181,8 @@ export default async function FortPage({ params }: { params: Promise<{ slug: str
           )}
         </div>
       </section>
+
+      {keeper && <KeeperDesk slug={fort.slug} name={fort.name} />}
 
       {/* ---------------- CHAPTER INDEX ---------------- */}
       <nav

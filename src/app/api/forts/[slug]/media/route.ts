@@ -58,8 +58,16 @@ export async function POST(request: Request, { params }: { params: Promise<{ slu
         favourite,
         credit: isAudio ? "Audio note by the keeper." : "Uploaded by the keeper.",
       });
-    } catch {
-      return NextResponse.json({ error: `Could not store ${file.name}.` }, { status: 500 });
+    } catch (e) {
+      return NextResponse.json(
+        {
+          error:
+            e instanceof Error && e.message
+              ? e.message
+              : `Could not store ${file.name}.`,
+        },
+        { status: 500 }
+      );
     }
   }
 

@@ -21,6 +21,7 @@ const DB_PATH = path.join(DATA_DIR, "museum.json");
 export const UPLOAD_DIR = path.join(DATA_DIR, "uploads");
 
 export const SUPABASE_ENABLED = REMOTE_ENABLED;
+export const HOSTED_STORAGE = REMOTE_ENABLED;
 
 /** A short per-instance cache keeps one object download from serving every request. */
 let remoteCache: { db: MuseumDB; at: number } | null = null;
@@ -368,8 +369,7 @@ export async function saveUpload(file: File): Promise<string> {
 
   if (REMOTE_ENABLED) {
     const contentType = file.type || EXT_TYPES[safeExt] || "application/octet-stream";
-    await putRemoteFile(name, new Uint8Array(buffer), contentType);
-    return `/api/files/${name}`;
+    return putRemoteFile(name, new Uint8Array(buffer), contentType);
   }
 
   if (!(await canWriteDisk())) {
