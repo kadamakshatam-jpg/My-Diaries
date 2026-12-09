@@ -34,8 +34,10 @@ Visit **`/admin`**. Only the keeper can sign in; visitors see a read-only diary.
 | `ADMIN_PASSWORD` | The keeper's password. **Set this before going online.** |
 | `AUTH_SECRET` | Signs the 12-hour session cookie. Use a long random string. |
 
-While `ADMIN_PASSWORD` is unset the desk uses the built-in default
-`shivaji1674`, and the login screen and dashboard show a warning until you change it.
+While `ADMIN_PASSWORD` is unset the desk falls back to the built-in default in
+`src/lib/auth.ts`, and the login screen and dashboard show a warning until you override it
+in the environment. Set `ADMIN_PASSWORD` on the host (Vercel → Settings → Environment
+Variables) to keep the password out of the public repository.
 
 From the desk you can:
 

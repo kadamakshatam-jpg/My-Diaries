@@ -5,7 +5,7 @@ import { cookies } from "next/headers";
 const COOKIE_NAME = "mfd_admin";
 const SESSION_HOURS = 12;
 
-export const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "shivaji1674";
+export const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "om@akshata007";
 export const USING_DEFAULT_PASSWORD = !process.env.ADMIN_PASSWORD;
 
 function secret() {

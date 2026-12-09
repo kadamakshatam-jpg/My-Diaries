@@ -39,8 +39,8 @@ export default async function LoginPage() {
               Before you share this link
             </p>
             <p className="mt-2 font-body text-[0.9rem] leading-relaxed text-parchment/65">
-              No <code className="text-gold-light">ADMIN_PASSWORD</code> is set, so the default
-              keeper password <strong className="text-parchment">shivaji1674</strong> is in use. Set{" "}
+              No <code className="text-gold-light">ADMIN_PASSWORD</code> is set, so the built-in
+              default keeper password is in use. Set{" "}
               <code className="text-gold-light">ADMIN_PASSWORD</code> and{" "}
               <code className="text-gold-light">AUTH_SECRET</code> in your environment (or in{" "}
               <code className="text-gold-light">.env.local</code>) before putting the site online.
