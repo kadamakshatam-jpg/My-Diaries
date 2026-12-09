@@ -1,0 +1,108 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "coord", "image", "elev", "districtLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2019683"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(72.88 18.65)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Raigad district"
+      },
+      "districtLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Konkan division"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q768332"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(73.690833333 16.108888888)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sindhudurg district"
+      },
+      "districtLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Konkan division"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132021321"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(73.76340019 18.41375751)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hindustan Petroleum Fuel Filling Station (Sinhagad Petroleum)"
+      },
+      "districtLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pune division"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132021344"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(73.91315 18.59744)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hindustan Petroleum Fuel Filling Station (Shree Jagadguru Petroleum)"
+      },
+      "districtLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pune division"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1804847"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(80.005277777 20.186111111)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gadchiroli district"
+      },
+      "districtLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nagpur division"
+      }
+    } ]
+  }
+}

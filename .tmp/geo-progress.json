@@ -1,0 +1,479 @@
+{
+  "ajobagad": {
+    "name": "Ajobagad Fort",
+    "skip": "no match"
+  },
+  "ambolgad": {
+    "name": "Ambolgad Fort",
+    "skip": "no match",
+    "lat": 16.644,
+    "lng": 73.331,
+    "district": "Maharashtra",
+    "place": "Wikidata Ambolgad",
+    "photo": null
+  },
+  "anjaneri": {
+    "name": "Anjaneri Fort",
+    "lat": 19.9201,
+    "lng": 73.5698,
+    "district": "Nashik",
+    "place": "Anjaneri fort, Anjaneri, Trimbakeshwar Subdistrict, Nashik, Maharashtra, 422212, India",
+    "photo": null
+  },
+  "asava": {
+    "name": "Asava Fort",
+    "skip": "no match",
+    "lat": 18.5161,
+    "lng": 73.8499,
+    "district": "Pune",
+    "place": "Asava Clinic, Appasaheb Bhagwat Path, Narayan Peth, Pune, Pune City Subdistrict, Pune, Maharashtra, 411030, India",
+    "photo": null
+  },
+  "bhairavgadshirpunje": {
+    "name": "Bhairavgad (Shirpunje)",
+    "lat": 19.469,
+    "lng": 73.7805,
+    "district": "Ahilyanagar",
+    "place": "Bhairavgad (Shirpunji), Shirpunje Budruk, Akola, Ahilyanagar District, Maharashtra, India",
+    "photo": null
+  },
+  "bhairavgadkothale": {
+    "name": "Bhairavgad (Kothale)",
+    "skip": "already plotted nearby"
+  },
+  "bhairavgad": {
+    "name": "Bhairavgad",
+    "skip": "already plotted nearby"
+  },
+  "bhamer": {
+    "name": "Bhamer",
+    "lat": 21.0651,
+    "lng": 74.3343,
+    "district": "Dhule",
+    "place": "Bhamer, Sakri Taluka, Dhule, Maharashtra, 424305, India",
+    "photo": null
+  },
+  "bhawangad": {
+    "name": "Bhawangad Fort",
+    "skip": "no match"
+  },
+  "bhivgad": {
+    "name": "Bhivgad Fort",
+    "skip": "no match"
+  },
+  "bhorgiri": {
+    "name": "Bhorgiri fort",
+    "lat": 19.0473,
+    "lng": 73.5668,
+    "district": "Pune",
+    "place": "Bhorgiri Fort, LoBhi, Yelawali, Bhorgiri, Khed, Pune, Maharashtra, India",
+    "photo": null
+  },
+  "chanda": {
+    "name": "Chanda Fort",
+    "lat": 19.9403,
+    "lng": 79.3126,
+    "district": "Chandrapur",
+    "place": "Chanda Fort, Chandrapur Bypass, Chandrapur, Chandrapur Taluka, Chandrapur, Maharashtra, 442401, India",
+    "photo": "Siege of Chanda, May 1818.jpg"
+  },
+  "chandragad": {
+    "name": "Chandragad Fort",
+    "lat": 18.0013,
+    "lng": 73.6195,
+    "district": "Raigad",
+    "place": "Chandragad Fort, Chandragad-Mahableshwar, Poladpur Taluka, Raigad, Maharashtra, India",
+    "photo": "Sri Ramalingeswara Temple in chandragad fort.jpg"
+  },
+  "dativare": {
+    "name": "Dativare fort",
+    "lat": 19.5105,
+    "lng": 72.7723,
+    "district": "Palghar",
+    "place": "Datiware, Palghar",
+    "photo": null
+  },
+  "devgad": {
+    "name": "Devgad fort",
+    "lat": 16.3879,
+    "lng": 73.3721,
+    "district": "Sindhudurg",
+    "place": "Devgad Fort, Devgad beach road, Devgad, Devgad Taluka, Sindhudurg, Maharashtra, 416613, India",
+    "photo": "Devgad fort.JPG"
+  },
+  "dhawalgad": {
+    "name": "Dhawalgad",
+    "lat": 18.429,
+    "lng": 74.1627,
+    "district": "Pune",
+    "place": "Dhawalgad Fort, SH63, Tekawadi, Purandhar, Pune, Maharashtra, India",
+    "photo": null
+  },
+  "dhunda": {
+    "name": "Dhunda fort",
+    "skip": "no match"
+  },
+  "dubergad": {
+    "name": "Dubergad",
+    "skip": "no match"
+  },
+  "durgabhandar": {
+    "name": "Durgabhandar",
+    "skip": "no match"
+  },
+  "gondhanapur": {
+    "name": "Gondhanapur",
+    "lat": 20.6758,
+    "lng": 76.5242,
+    "district": "Buldhana",
+    "place": "Gondhanapur, Khamgaon, Buldhana, Maharashtra, India",
+    "photo": null
+  },
+  "gopalgad": {
+    "name": "Gopalgad",
+    "skip": "already plotted nearby"
+  },
+  "gumtara": {
+    "name": "Gumtara Fort",
+    "lat": 19.4351,
+    "lng": 73.0381,
+    "district": "Thane",
+    "place": "Gumtara Fort, Vajreshwari Rd, Vajreshwari, Bhiwandi Subdistrict, Thane, Maharashtra, 401204, India",
+    "photo": null
+  },
+  "harihar": {
+    "name": "Harihar fort",
+    "lat": 19.9047,
+    "lng": 73.472,
+    "district": "Nashik",
+    "place": "Harihar Fort, hiking path, Harshewadi, Trimbakeshwar Subdistrict, Nashik, Maharashtra, India",
+    "photo": "Harihar fort Nashik Maharashtra.jpg"
+  },
+  "indori": {
+    "name": "Indori fort",
+    "skip": "no match",
+    "lat": 21.2977,
+    "lng": 79.4945,
+    "district": "Nagpur",
+    "place": "Indori Rithi, Mauda Taluka, Nagpur, Maharashtra, India",
+    "photo": null
+  },
+  "indrai": {
+    "name": "Indrai fort",
+    "lat": 20.3605,
+    "lng": 74.2082,
+    "district": "Nashik",
+    "place": "Indrai fort, Chandvad, Chandwad Taluka, Nashik, Maharashtra, 423101, India",
+    "photo": null
+  },
+  "jamgaon": {
+    "name": "Jamgaon Fort",
+    "lat": 19.0674,
+    "lng": 74.5168,
+    "district": "Ahilyanagar",
+    "place": "Jamgaon Fort, MDR62, Substation, Bhalawani, Parner, Ahilyanagar District, Maharashtra, 414103, India",
+    "photo": null
+  },
+  "jamner": {
+    "name": "Jamner Fort",
+    "skip": "no match",
+    "lat": 20.8094,
+    "lng": 75.7792,
+    "district": "Maharashtra",
+    "place": "Wikidata Jamner",
+    "photo": null
+  },
+  "javlya": {
+    "name": "Javlya fort",
+    "skip": "no match"
+  },
+  "kaladgad": {
+    "name": "Kaladgad",
+    "lat": 19.4234,
+    "lng": 73.7596,
+    "district": "Ahilyanagar",
+    "place": "Kaladgad (Bhairoba Dongar), Pethechiwadi, Akola, Ahilyanagar District, Maharashtra, India",
+    "photo": null
+  },
+  "kalanandigad": {
+    "name": "Kalanandigad",
+    "skip": "no match"
+  },
+  "kavnai": {
+    "name": "Kavnai fort",
+    "lat": 19.7736,
+    "lng": 73.6195,
+    "district": "Nashik",
+    "place": "Kavnai fort, Vandev kavnai trek, Khambale, Igatpuri Subdistrict, Nashik, Maharashtra, 422402, India",
+    "photo": null
+  },
+  "khanderi": {
+    "name": "Khanderi",
+    "lat": 18.7043,
+    "lng": 72.8133,
+    "district": "Raigad",
+    "place": "Kanhoji Angre Island, Raigad, Maharashtra, India",
+    "photo": null
+  },
+  "laling": {
+    "name": "Laling fort",
+    "lat": 20.8115,
+    "lng": 74.7392,
+    "district": "Dhule",
+    "place": "Laling Fort, NH60, Arvi, Dhule Taluka, Dhule, Maharashtra, 424006, India",
+    "photo": "Laling Fort, Dhule, Maharashtra, India.jpg"
+  },
+  "machnur": {
+    "name": "Machnur Fort",
+    "skip": "no match",
+    "lat": 18.7636,
+    "lng": 77.8053,
+    "district": "Nanded",
+    "place": "Machnur, Biloli, Nanded, Maharashtra, 431711, India",
+    "photo": null
+  },
+  "malegaon": {
+    "name": "Malegaon fort",
+    "skip": "no match",
+    "lat": 20.5497,
+    "lng": 74.5347,
+    "district": "Nashik",
+    "place": "Malegaon, Nashik",
+    "photo": null
+  },
+  "manjarsubha": {
+    "name": "Manjarsubha Fort",
+    "skip": "no match"
+  },
+  "mankigad": {
+    "name": "Mankigad fort",
+    "skip": "no match"
+  },
+  "metghar": {
+    "name": "Metghar Fort",
+    "skip": "no match",
+    "lat": 19.9329,
+    "lng": 73.5146,
+    "district": "Nashik",
+    "place": "Metghar, Trimbak, Trimbakeshwar Subdistrict, Nashik, Maharashtra, 422212, India",
+    "photo": null
+  },
+  "morgiri": {
+    "name": "Morgiri Fort",
+    "lat": 18.665,
+    "lng": 73.4203,
+    "district": "Pune",
+    "place": "Morgiri fort, Mulshi Subdistrict, Pune, Maharashtra, India",
+    "photo": null
+  },
+  "nanded": {
+    "name": "Nanded fort",
+    "lat": 19.1416,
+    "lng": 77.3248,
+    "district": "Nanded",
+    "place": "Nanded Fort, NH50;NH361, Waghala, Nanded, Maharashtra, 431600, India",
+    "photo": "Relics at Fort Bagrian.jpg"
+  },
+  "nandoshi": {
+    "name": "Nandoshi fort",
+    "skip": "no match",
+    "lat": 18.4323,
+    "lng": 73.7961,
+    "district": "Pune",
+    "place": "Nandoshi Road, Dhayari, Haveli Subdistrict, Pune, Maharashtra, 411024, India",
+    "photo": null
+  },
+  "narnala": {
+    "name": "Narnala",
+    "lat": 21.236,
+    "lng": 77.0247,
+    "district": "Amravati",
+    "place": "Narnala Fort, SH203, Gularghat, Kelpani, Chikhaldara, Amravati, Maharashtra, India",
+    "photo": null
+  },
+  "narsimhagad": {
+    "name": "Narsimhagad",
+    "skip": "no match"
+  },
+  "nimgirihanumantgad": {
+    "name": "Nimgiri-Hanumantgad fort",
+    "lat": 19.295,
+    "lng": 73.7727,
+    "district": "Pune",
+    "place": "Nimgiri Fort, Hanumantgad and Nimgiri fort, Umberwadi, Khandichiwadi, Junnar, Pune, Maharashtra, India",
+    "photo": null
+  },
+  "padmdurang": {
+    "name": "Padmdurang fort",
+    "skip": "no match"
+  },
+  "palashi": {
+    "name": "Palashi Fort",
+    "lat": 19.2821,
+    "lng": 74.4007,
+    "district": "Ahilyanagar",
+    "place": "Palashi Fort, MDR27, Khadakwadi, Parner, Ahilyanagar District, Maharashtra, India",
+    "photo": null
+  },
+  "pemgirishahagad": {
+    "name": "Pemgiri Fort/ Shahagad",
+    "skip": "no match"
+  },
+  "pimpalgaonraja": {
+    "name": "Pimpalgaon Raja Fort",
+    "skip": "no match",
+    "lat": 20.7167,
+    "lng": 76.4333,
+    "district": "Maharashtra",
+    "place": "Wikidata Pimpalgaon Raja",
+    "photo": null
+  },
+  "pimpaldoh": {
+    "name": "Pimpaldoh Fort",
+    "skip": "no match"
+  },
+  "ramshej": {
+    "name": "Ramshej fort",
+    "lat": 20.1137,
+    "lng": 73.7671,
+    "district": "Nashik",
+    "place": "Ramshej Fort, NH848;SH22, Zarlipada, Dindori Taluka, Nashik, Maharashtra, India",
+    "photo": "Rocks on the Ramshej fort, Nashik.jpg"
+  },
+  "ramtek": {
+    "name": "Ramtek",
+    "lat": 21.3936,
+    "lng": 79.2999,
+    "district": "Nagpur",
+    "place": "Ramtek, NH753, Khairi, Ramtek Taluka, Nagpur, Maharashtra, 441401, India",
+    "photo": "Ramtek fort and historic Hindu temples, Maharashtra.jpg"
+  },
+  "ratandurg": {
+    "name": "Ratandurg fort",
+    "skip": "no match"
+  },
+  "revdanda": {
+    "name": "Revdanda fort",
+    "lat": 18.5471,
+    "lng": 72.9273,
+    "district": "Raigad",
+    "place": "Revdanda Fort, MSH4, Chaul, Alibag Taluka, Raigad, Maharashtra, 402203, India",
+    "photo": null
+  },
+  "sakharkherda": {
+    "name": "Sakharkherda Fort",
+    "skip": "no match",
+    "lat": 20.2056,
+    "lng": 76.3976,
+    "district": "Buldhana",
+    "place": "Sakharkherda, Sindkhed Raja, Buldhana, Maharashtra, 443202, India",
+    "photo": null
+  },
+  "sakshigad": {
+    "name": "Sakshigad",
+    "skip": "no match"
+  },
+  "sarjekot": {
+    "name": "Sarjekot fort",
+    "skip": "no match"
+  },
+  "saurabh": {
+    "name": "Saurabh Fort",
+    "skip": "no match",
+    "lat": 18.5214,
+    "lng": 73.766,
+    "district": "Pune",
+    "place": "Saurabh, Uttamnagar road, Bavdhan Budruk, Bavdhan, Pune City Subdistrict, Pune, Maharashtra, 411072, India",
+    "photo": null
+  },
+  "solapur": {
+    "name": "Solapur Fort",
+    "skip": "no match",
+    "lat": 17.6703,
+    "lng": 75.9011,
+    "district": "Maharashtra",
+    "place": "Wikidata Solapur",
+    "photo": null
+  },
+  "sondai": {
+    "name": "Sondai fort",
+    "lat": 18.9459,
+    "lng": 73.2959,
+    "district": "Raigad",
+    "place": "Sondai Fort, Road to Borgaon, Wagheshwar, Bhagatwadi, Khalapur Taluka, Raigad, Maharashtra, 410102, India",
+    "photo": null
+  },
+  "sumargad": {
+    "name": "Sumargad",
+    "lat": 17.8085,
+    "lng": 73.512,
+    "district": "Ratnagiri",
+    "place": "Sumargad, Khed Taluka, Ratnagiri, Maharashtra, 415730, India",
+    "photo": null
+  },
+  "suvarnadurg": {
+    "name": "Suvarnadurg",
+    "lat": 17.8169,
+    "lng": 73.0845,
+    "district": "Ratnagiri",
+    "place": "सुवर्णदुर्ग, MSH4, Mothi Godibav, Murud, Harnai, Dapoli Taluka, Ratnagiri, Maharashtra, 415713, India",
+    "photo": "Ruins of the Goa Fort.jpg"
+  },
+  "tailbaila": {
+    "name": "Tailbaila fort",
+    "skip": "no match",
+    "lat": 18.5768,
+    "lng": 73.3136,
+    "district": "Raigad",
+    "place": "Sudhagad to tailbaila, Thanale, Sudhagad Taluka, Raigad, Maharashtra, India",
+    "photo": null
+  },
+  "tandulwadi": {
+    "name": "Tandulwadi fort",
+    "lat": 19.6181,
+    "lng": 72.8408,
+    "district": "Palghar",
+    "place": "Tandulwadi fort, Tandulwadi Fort Path, Tandulwadi, Palghar Subdistrict, Palghar, Maharashtra, India",
+    "photo": "Tandulwadi fort.jpg"
+  },
+  "terekhol": {
+    "name": "Terekhol Fort",
+    "skip": "no match"
+  },
+  "underi": {
+    "name": "Underi",
+    "lat": 18.7072,
+    "lng": 72.8422,
+    "district": "Raigad",
+    "place": "Underi, Thal, Raigad, Maharashtra, India",
+    "photo": null
+  },
+  "vaghera": {
+    "name": "Vaghera Fort",
+    "lat": 20.0327,
+    "lng": 73.4791,
+    "district": "Nashik",
+    "place": "Vaghera Fort, Ilunja, Trimbakeshwar Subdistrict, Nashik, Maharashtra, India",
+    "photo": null
+  },
+  "vajragad": {
+    "name": "Vajragad",
+    "lat": 18.2844,
+    "lng": 73.9891,
+    "district": "Pune",
+    "place": "Vajragad, Narayanpur, Purandhar, Pune, Maharashtra, 412102, India",
+    "photo": null
+  },
+  "vasantgad": {
+    "name": "Vasantgad",
+    "lat": 17.3309,
+    "lng": 74.1048,
+    "district": "Satara",
+    "place": "Vasantgad, Patan Karad Road, Karad, Satara, Maharashtra, 415114, India",
+    "photo": null
+  },
+  "virathan": {
+    "name": "Virathan Fort",
+    "skip": "no match"
+  }
+}

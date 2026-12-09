@@ -1,0 +1,70 @@
+{
+  "ajobagad": {
+    "name": "Ajobagad Fort",
+    "qid": null
+  },
+  "ambolgad": {
+    "name": "Ambolgad Fort",
+    "qid": null
+  },
+  "anjaneri": {
+    "name": "Anjaneri Fort",
+    "qid": null
+  },
+  "asava": {
+    "name": "Asava Fort",
+    "qid": null
+  },
+  "bhairavgadshirpunje": {
+    "name": "Bhairavgad (Shirpunje)",
+    "qid": null
+  },
+  "bhairavgadkothale": {
+    "name": "Bhairavgad (Kothale)",
+    "qid": null
+  },
+  "bhairavgad": {
+    "name": "Bhairavgad",
+    "qid": null
+  },
+  "bhamer": {
+    "name": "Bhamer",
+    "qid": null
+  },
+  "bhawangad": {
+    "name": "Bhawangad Fort",
+    "qid": null
+  },
+  "bhivgad": {
+    "name": "Bhivgad Fort",
+    "qid": null
+  },
+  "bhorgiri": {
+    "name": "Bhorgiri fort",
+    "qid": "Q19810046",
+    "label": "Bhorgiri Fort",
+    "description": "ancient Indian fort"
+  },
+  "chanda": {
+    "name": "Chanda Fort",
+    "qid": "Q24947871",
+    "label": "Chanda Fort railway station",
+    "description": "Railway Station in Maharashtra, India"
+  },
+  "chandragad": {
+    "name": "Chandragad Fort",
+    "qid": null
+  },
+  "dativare": {
+    "name": "Dativare fort",
+    "qid": "Q13117922",
+    "label": "Dativare Fort",
+    "description": ""
+  },
+  "devgad": {
+    "name": "Devgad fort",
+    "qid": "Q85756615",
+    "label": "Devgad Fort",
+    "description": "16th-century fort in Sindhudurg, Maharashtra, India"
+  }
+}

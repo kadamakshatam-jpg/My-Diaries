@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Placeholder — photograph of this fort not yet added">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#3a2a20"/>
+      <stop offset="55%" stop-color="#241813"/>
+      <stop offset="100%" stop-color="#140d0a"/>
+    </radialGradient>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#e8d5ac" opacity="0.035"/>
+      <circle cx="4" cy="4" r="0.5" fill="#e8d5ac" opacity="0.025"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B58A43" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#B58A43" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grain)"/>
+
+  <!-- faint survey lines -->
+  <g stroke="#B58A43" stroke-width="1" opacity="0.1">
+    <path d="M0 250 H1600 M0 500 H1600 M0 750 H1600"/>
+    <path d="M400 0 V1000 M800 0 V1000 M1200 0 V1000"/>
+  </g>
+
+  <!-- hill silhouette -->
+  <path d="M0 780 L180 700 L300 742 L430 640 L560 720 L700 660 L820 730 L960 690 L1100 760 L1250 700 L1400 745 L1600 690 V1000 H0 Z" fill="#1b120e" opacity="0.85"/>
+  <path d="M0 860 L200 800 L360 845 L520 790 L700 850 L880 800 L1060 855 L1240 810 L1420 850 L1600 805 V1000 H0 Z" fill="#120b09" opacity="0.9"/>
+
+  <!-- fort glyph -->
+  <g transform="translate(800 470)" stroke="url(#fade)" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-120 90 V-30 H-88 V14 H-40 V-30 H40 V14 H88 V-30 H120 V90 Z"/>
+    <path d="M-44 90 V28 a28 28 0 0 1 56 0 v62"/>
+    <path d="M0 -74 L22 -42 L0 -24 L-22 -42 Z"/>
+    <path d="M-150 120 H150"/>
+    <path d="M-118 -12 H-92 M-58 20 H-24 M24 20 H58 M92 -12 H118"/>
+  </g>
+
+  <!-- caption -->
+  <g transform="translate(800 905)" text-anchor="middle">
+    <path d="M-150 0 H150" stroke="#B58A43" stroke-width="1" opacity="0.45"/>
+    <text x="0" y="34" fill="#C69B55" font-family="Cinzel, Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="8" opacity="0.85">
+      PHOTOGRAPH PENDING
+    </text>
+    <text x="0" y="62" fill="#E8D5AC" font-family="Georgia, serif" font-style="italic" font-size="16" letter-spacing="1" opacity="0.45">
+      A real photograph can be added from the Keeper&apos;s Desk
+    </text>
+  </g>
+</svg>

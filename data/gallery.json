@@ -1,0 +1,740 @@
+{
+  "raigad": [
+    {
+      "src": "/forts/gallery/raigad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARaigad_fort_towers.jpg",
+      "artist": "rohit gowaikar",
+      "license": "CC BY-SA 2.0",
+      "title": "Raigad fort towers"
+    },
+    {
+      "src": "/forts/gallery/raigad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AShivaji_Maharaj_Raigad.jpg",
+      "artist": "User:Cj.samson",
+      "license": "GFDL 1.2",
+      "title": "Shivaji Maharaj Raigad"
+    },
+    {
+      "src": "/forts/gallery/raigad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARaigad_Fort_-_Pune.jpg",
+      "artist": "Upendra Pandey",
+      "license": "CC BY-SA 3.0",
+      "title": "Raigad Fort - Pune"
+    }
+  ],
+  "rajgad": [
+    {
+      "src": "/forts/gallery/rajgad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABali_Khila_Rajgad_Maharashtra.jpg",
+      "artist": "Cj.samson",
+      "license": "CC BY 3.0",
+      "title": "Bali Khila Rajgad Maharashtra"
+    },
+    {
+      "src": "/forts/gallery/rajgad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARajgad_Fort_(82441).jpg",
+      "artist": "Suraj Digrase",
+      "license": "CC0",
+      "title": "Rajgad Fort (82441)"
+    },
+    {
+      "src": "/forts/gallery/rajgad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARajgad_Fort_(29473).jpg",
+      "artist": "Suraj Digrase",
+      "license": "CC0",
+      "title": "Rajgad Fort (29473)"
+    }
+  ],
+  "ratangad": [
+    {
+      "src": "/forts/gallery/ratangad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARatangad_entrance.jpg",
+      "artist": "Elroy Serrao",
+      "license": "CC BY-SA 2.0",
+      "title": "Ratangad entrance"
+    },
+    {
+      "src": "/forts/gallery/ratangad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ALadder_Trail.jpg",
+      "artist": "Elroy Serrao",
+      "license": "CC BY-SA 2.0",
+      "title": "Ladder Trail"
+    },
+    {
+      "src": "/forts/gallery/ratangad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AChor_Darwaza.jpg",
+      "artist": "Elroy Serrao",
+      "license": "CC BY-SA 2.0",
+      "title": "Chor Darwaza"
+    }
+  ],
+  "pratapgad": [
+    {
+      "src": "/forts/gallery/pratapgad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APratapgad_Fort%2CMaharashtra%2CIndia.JPG",
+      "artist": "Aniket Wadkar",
+      "license": "CC BY-SA 3.0",
+      "title": "Pratapgad Fort,Maharashtra,India"
+    },
+    {
+      "src": "/forts/gallery/pratapgad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APratapgad_fort_in_Maharashtra.jpg",
+      "artist": "सुबोध कुलकर्णी",
+      "license": "CC BY-SA 4.0",
+      "title": "Pratapgad fort in Maharashtra"
+    },
+    {
+      "src": "/forts/gallery/pratapgad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AViews_of_Pratapgad_fort_in_Satara_district%2C_Maharashtra_03.jpg",
+      "artist": "सुबोध कुलकर्णी",
+      "license": "CC BY-SA 4.0",
+      "title": "Views of Pratapgad fort in Satara district, Maharashtra 03"
+    }
+  ],
+  "janjira": [
+    {
+      "src": "/forts/gallery/janjira-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMurud-Janjira_Fort_near_Murud_Raigad_Maharashtra_DPP_0093_(2).JPG",
+      "artist": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 3.0",
+      "title": "Murud-Janjira Fort near Murud Raigad Maharashtra DPP 0093 (2)"
+    },
+    {
+      "src": "/forts/gallery/janjira-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMurud-Janjira_Fort_near_Murud_Raigad_Maharashtra_DPP_0093_(1).JPG",
+      "artist": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 3.0",
+      "title": "Murud-Janjira Fort near Murud Raigad Maharashtra DPP 0093 (1)"
+    },
+    {
+      "src": "/forts/gallery/janjira-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMurud_Janjira_Fort_near_Murud_Raigad_Maharashtra_DPP_0093_(3).JPG",
+      "artist": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 3.0",
+      "title": "Murud Janjira Fort near Murud Raigad Maharashtra DPP 0093 (3)"
+    }
+  ],
+  "panhala": [
+    {
+      "src": "/forts/gallery/panhala-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABaji_Prabhu_Deshpande_Statue_in_Panhala_Fort.jpg",
+      "artist": "Ankur P",
+      "license": "CC BY-SA 2.0",
+      "title": "Baji Prabhu Deshpande Statue in Panhala Fort"
+    },
+    {
+      "src": "/forts/gallery/panhala-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARemotest_Rampart_on_Panhala.jpg",
+      "artist": "Ankur P",
+      "license": "CC BY-SA 2.0",
+      "title": "Remotest Rampart on Panhala"
+    },
+    {
+      "src": "/forts/gallery/panhala-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APanhala_fort_staircase.jpg",
+      "artist": "Avinashisonline",
+      "license": "CC BY-SA 4.0",
+      "title": "Panhala fort staircase"
+    }
+  ],
+  "shivneri": [
+    {
+      "src": "/forts/gallery/shivneri-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AInside_shivneri_fort.jpg",
+      "artist": "rohit gowaikar",
+      "license": "CC BY-SA 2.0",
+      "title": "Inside shivneri fort"
+    },
+    {
+      "src": "/forts/gallery/shivneri-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AShivneri_Fort.jpg",
+      "artist": "Oj24031989",
+      "license": "CC BY-SA 3.0",
+      "title": "Shivneri Fort"
+    },
+    {
+      "src": "/forts/gallery/shivneri-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATowards_SHIVNERI_FORT%2C_MAHARASHTRA.jpg",
+      "artist": "Srinath19",
+      "license": "CC BY-SA 4.0",
+      "title": "Towards SHIVNERI FORT, MAHARASHTRA"
+    }
+  ],
+  "lohagad": [
+    {
+      "src": "/forts/gallery/lohagad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABastions_of_Lohagad_Fort_4.jpg",
+      "artist": "Rangan Datta Wiki",
+      "license": "CC BY-SA 4.0",
+      "title": "Bastions of Lohagad Fort 4"
+    },
+    {
+      "src": "/forts/gallery/lohagad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABastions_of_Lohagad_Fort_2.jpg",
+      "artist": "Rangan Datta Wiki",
+      "license": "CC BY-SA 4.0",
+      "title": "Bastions of Lohagad Fort 2"
+    },
+    {
+      "src": "/forts/gallery/lohagad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABastions_of_Lohagad_Fort_3.jpg",
+      "artist": "Rangan Datta Wiki",
+      "license": "CC BY-SA 4.0",
+      "title": "Bastions of Lohagad Fort 3"
+    }
+  ],
+  "sinhagad": [
+    {
+      "src": "/forts/gallery/sinhagad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASinhagad_Fort_(47642).jpg",
+      "artist": "Suraj Digrase",
+      "license": "CC0",
+      "title": "Sinhagad Fort (47642)"
+    },
+    {
+      "src": "/forts/gallery/sinhagad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASinhagad_Fort_(90210).jpg",
+      "artist": "Suraj Digrase",
+      "license": "CC0",
+      "title": "Sinhagad Fort (90210)"
+    },
+    {
+      "src": "/forts/gallery/sinhagad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASinhagad_Fort_(49146).jpg",
+      "artist": "Suraj Digrase",
+      "license": "CC0",
+      "title": "Sinhagad Fort (49146)"
+    }
+  ],
+  "torna": [
+    {
+      "src": "/forts/gallery/torna-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATorna_entrance.jpg",
+      "artist": "Amogh Sarpotdar",
+      "license": "CC BY-SA 2.0",
+      "title": "Torna entrance"
+    },
+    {
+      "src": "/forts/gallery/torna-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATorna_Fort.png",
+      "artist": "Purplesky91",
+      "license": "CC BY-SA 3.0",
+      "title": "Torna Fort"
+    },
+    {
+      "src": "/forts/gallery/torna-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATorna_fort_view_from_Rajgad.jpg",
+      "artist": "Tokendra",
+      "license": "CC BY-SA 4.0",
+      "title": "Torna fort view from Rajgad"
+    }
+  ],
+  "purandar": [
+    {
+      "src": "/forts/gallery/purandar-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APurandar_fort.jpg",
+      "artist": "rohit gowaikar",
+      "license": "CC BY-SA 2.0",
+      "title": "Purandar fort"
+    },
+    {
+      "src": "/forts/gallery/purandar-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APurandar_fort_entrance.jpg",
+      "artist": "Ankur P",
+      "license": "CC BY-SA 2.0",
+      "title": "Purandar fort entrance"
+    },
+    {
+      "src": "/forts/gallery/purandar-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APurandar_fort_bastion.jpg",
+      "artist": "Ankur P",
+      "license": "CC BY-SA 2.0",
+      "title": "Purandar fort bastion"
+    }
+  ],
+  "harishchandragad": [
+    {
+      "src": "/forts/gallery/harishchandragad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKalbhairav_pinnacle_Scj.jpg",
+      "artist": "Cj.samson",
+      "license": "GFDL 1.2",
+      "title": "Kalbhairav pinnacle Scj"
+    },
+    {
+      "src": "/forts/gallery/harishchandragad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHarishchandragad_view_from_caves.jpg",
+      "artist": "Tokendra",
+      "license": "CC BY-SA 4.0",
+      "title": "Harishchandragad view from caves"
+    },
+    {
+      "src": "/forts/gallery/harishchandragad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHarishchandragad_Harishchandreshwar_Temple_view_from_caves.jpg",
+      "artist": "Tokendra",
+      "license": "CC BY-SA 4.0",
+      "title": "Harishchandragad Harishchandreshwar Temple view from caves"
+    }
+  ],
+  "rajmachi": [
+    {
+      "src": "/forts/gallery/rajmachi-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARajmachi_Fort.JPG",
+      "artist": "Rhushiraj Patil (rishanimates)",
+      "license": "CC BY-SA 3.0",
+      "title": "Rajmachi Fort"
+    },
+    {
+      "src": "/forts/gallery/rajmachi-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARajmachi_Fort_Water_Storage.JPG",
+      "artist": "Rhushiraj Patil (rishanimates)",
+      "license": "CC BY-SA 3.0",
+      "title": "Rajmachi Fort Water Storage"
+    },
+    {
+      "src": "/forts/gallery/rajmachi-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARajmachi_Fort_(153460031).jpeg",
+      "artist": "Rohit Nair",
+      "license": "CC0",
+      "title": "Rajmachi Fort (153460031)"
+    }
+  ],
+  "tung": [
+    {
+      "src": "/forts/gallery/tung-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3APeek_a_boo.jpg",
+      "artist": "rohit gowaikar",
+      "license": "CC BY-SA 2.0",
+      "title": "Peek a boo"
+    },
+    {
+      "src": "/forts/gallery/tung-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATung_fort.jpg",
+      "artist": "Pranav Lawate",
+      "license": "CC BY-SA 4.0",
+      "title": "Tung fort"
+    },
+    {
+      "src": "/forts/gallery/tung-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATung_fort_1.jpg",
+      "artist": "Ccmarathe",
+      "license": "CC BY-SA 4.0",
+      "title": "Tung fort 1"
+    }
+  ],
+  "tikona": [
+    {
+      "src": "/forts/gallery/tikona-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATikona_fort_ramparts.jpg",
+      "artist": "Hrishikesh Burkule",
+      "license": "CC BY 2.0",
+      "title": "Tikona fort ramparts"
+    },
+    {
+      "src": "/forts/gallery/tikona-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATikona_Panorama.jpg",
+      "artist": "Rushil Fernandes",
+      "license": "CC BY-SA 3.0",
+      "title": "Tikona Panorama"
+    },
+    {
+      "src": "/forts/gallery/tikona-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATikona_mid.jpg",
+      "artist": "ABP358",
+      "license": "CC BY-SA 4.0",
+      "title": "Tikona mid"
+    }
+  ],
+  "korigad": [
+    {
+      "src": "/forts/gallery/korigad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKorigad_sometimes.jpg",
+      "artist": "Amogh Sarpotdar",
+      "license": "CC BY-SA 2.0",
+      "title": "Korigad sometimes"
+    },
+    {
+      "src": "/forts/gallery/korigad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKorigad_Fort_20180923_140136.jpg",
+      "artist": "Vengolis",
+      "license": "CC BY-SA 4.0",
+      "title": "Korigad Fort 20180923 140136"
+    },
+    {
+      "src": "/forts/gallery/korigad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKorigad_Fort_20180923_141218.jpg",
+      "artist": "Vengolis",
+      "license": "CC BY-SA 4.0",
+      "title": "Korigad Fort 20180923 141218"
+    }
+  ],
+  "visapur": [
+    {
+      "src": "/forts/gallery/visapur-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVisapur_fort_Ramparts.JPG",
+      "artist": "Varun Patil",
+      "license": "CC BY-SA 3.0",
+      "title": "Visapur fort Ramparts"
+    },
+    {
+      "src": "/forts/gallery/visapur-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVisapur_Fort.jpg",
+      "artist": "Bvanarse",
+      "license": "CC BY-SA 3.0",
+      "title": "Visapur Fort"
+    },
+    {
+      "src": "/forts/gallery/visapur-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ACattle_on_the_way_to_Visapur_Fort_Trek%2CPune_by_NishantAChavan.JPG",
+      "artist": "NishantAChavan",
+      "license": "CC BY-SA 3.0",
+      "title": "Cattle on the way to Visapur Fort Trek,Pune by NishantAChavan"
+    }
+  ],
+  "karnala": [
+    {
+      "src": "/forts/gallery/karnala-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKarnala_Fort.jpg",
+      "artist": "Elroy Serrao",
+      "license": "CC BY-SA 2.0",
+      "title": "Karnala Fort"
+    },
+    {
+      "src": "/forts/gallery/karnala-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMisty_Karnala_Fort.jpg",
+      "artist": "Anil R",
+      "license": "CC BY 2.0",
+      "title": "Misty Karnala Fort"
+    },
+    {
+      "src": "/forts/gallery/karnala-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKarnala_fort_2.jpg",
+      "artist": "rohit gowaikar",
+      "license": "CC BY-SA 2.0",
+      "title": "Karnala fort 2"
+    }
+  ],
+  "vijaydurg": [
+    {
+      "src": "/forts/gallery/vijaydurg-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVijaydurg_Fort_13.jpg",
+      "artist": "Rehansarang",
+      "license": "CC BY-SA 4.0",
+      "title": "Vijaydurg Fort 13"
+    },
+    {
+      "src": "/forts/gallery/vijaydurg-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVijaydurg_Fort_14.jpg",
+      "artist": "Rehansarang",
+      "license": "CC BY-SA 4.0",
+      "title": "Vijaydurg Fort 14"
+    },
+    {
+      "src": "/forts/gallery/vijaydurg-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVijaydurg_Fort_15.jpg",
+      "artist": "Rehansarang",
+      "license": "CC BY-SA 4.0",
+      "title": "Vijaydurg Fort 15"
+    }
+  ],
+  "sindhudurg": [
+    {
+      "src": "/forts/gallery/sindhudurg-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASindhudurg_fort_interior.jpg",
+      "artist": "Elroy Serrao",
+      "license": "CC BY-SA 2.0",
+      "title": "Sindhudurg fort interior"
+    },
+    {
+      "src": "/forts/gallery/sindhudurg-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASindhudurg_fort_with_sea.jpg",
+      "artist": "Elroy Serrao",
+      "license": "CC BY-SA 2.0",
+      "title": "Sindhudurg fort with sea"
+    },
+    {
+      "src": "/forts/gallery/sindhudurg-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASindhudurg_Fort%2C_Maharashtra%2C_India_(2017).jpg",
+      "artist": "Harsh7777",
+      "license": "CC BY-SA 4.0",
+      "title": "Sindhudurg Fort, Maharashtra, India (2017)"
+    }
+  ],
+  "kolaba": [
+    {
+      "src": "/forts/gallery/kolaba-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AColaba_Fort%2C_1855.jpg",
+      "artist": "AnonymousUnknown author",
+      "license": "Public domain",
+      "title": "Colaba Fort, 1855"
+    },
+    {
+      "src": "/forts/gallery/kolaba-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAlibag_Fort1.JPG",
+      "artist": "Rakesh Ayilliath",
+      "license": "CC BY-SA 3.0",
+      "title": "Alibag Fort1"
+    },
+    {
+      "src": "/forts/gallery/kolaba-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAlibag_Sea_beach_3%2C_Maharashtra.JPG",
+      "artist": "Vishaltomar ifm",
+      "license": "CC BY-SA 3.0",
+      "title": "Alibag Sea beach 3, Maharashtra"
+    }
+  ],
+  "vasai": [
+    {
+      "src": "/forts/gallery/vasai-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVasaifort.jpg",
+      "artist": "en:User:Oknitop. Transferred to Commons by User:Carlos Luis M C da Cruz.",
+      "license": "CC BY-SA 3.0",
+      "title": "Vasaifort"
+    },
+    {
+      "src": "/forts/gallery/vasai-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABassein_Fort_entrance.jpg",
+      "artist": "Himanshu Sarpotdar",
+      "license": "CC BY 2.0",
+      "title": "Bassein Fort entrance"
+    },
+    {
+      "src": "/forts/gallery/vasai-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVasai_Fort_Panorama_01.jpg",
+      "artist": "Gladson777",
+      "license": "CC BY-SA 4.0",
+      "title": "Vasai Fort Panorama 01"
+    }
+  ],
+  "arnala": [
+    {
+      "src": "/forts/gallery/arnala-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AArnala_Fort.JPG",
+      "artist": "Silchar",
+      "license": "Public domain",
+      "title": "Arnala Fort"
+    },
+    {
+      "src": "/forts/gallery/arnala-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AArnala-fort-octagonal-reservoir.jpg",
+      "artist": "Damitr",
+      "license": "CC BY-SA 3.0",
+      "title": "Arnala-fort-octagonal-reservoir"
+    },
+    {
+      "src": "/forts/gallery/arnala-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AArnala-fort-entrance-detail.jpg",
+      "artist": "Damitr",
+      "license": "CC BY-SA 3.0",
+      "title": "Arnala-fort-entrance-detail"
+    }
+  ],
+  "daulatabad": [
+    {
+      "src": "/forts/gallery/daulatabad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADaulatabad_Fort_%26_Chand_Minar_Aurangabad_Maharashtra.jpg",
+      "artist": "Tejas168",
+      "license": "CC BY-SA 4.0",
+      "title": "Daulatabad Fort & Chand Minar Aurangabad Maharashtra"
+    },
+    {
+      "src": "/forts/gallery/daulatabad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADAULATABAD_FORT_AURANGABAD_MAHARASHTRA_005.jpg",
+      "artist": "Vishwajitbansode",
+      "license": "CC BY-SA 4.0",
+      "title": "DAULATABAD FORT AURANGABAD MAHARASHTRA 005"
+    },
+    {
+      "src": "/forts/gallery/daulatabad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADAULATABAD_FORT_AURANGABAD_MAHARASHTRA_010.jpg",
+      "artist": "Vishwajitbansode",
+      "license": "CC BY-SA 4.0",
+      "title": "DAULATABAD FORT AURANGABAD MAHARASHTRA 010"
+    }
+  ],
+  "ahmednagar": [
+    {
+      "src": "/forts/gallery/ahmednagar-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAhmednagar_fort_2.jpg",
+      "artist": "William Miller",
+      "license": "Public domain",
+      "title": "Ahmednagar fort 2"
+    },
+    {
+      "src": "/forts/gallery/ahmednagar-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAhmednagar_fort_1.jpg",
+      "artist": "William Miller",
+      "license": "Public domain",
+      "title": "Ahmednagar fort 1"
+    },
+    {
+      "src": "/forts/gallery/ahmednagar-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AIndia2012_Ahmednagar_Fort.jpg",
+      "artist": "Glasreifen",
+      "license": "CC BY-SA 4.0",
+      "title": "India2012 Ahmednagar Fort"
+    }
+  ],
+  "vishalgad": [
+    {
+      "src": "/forts/gallery/vishalgad-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASurviving_Structure_on_Vishalgad.jpg",
+      "artist": "Ankur P",
+      "license": "CC BY-SA 2.0",
+      "title": "Surviving Structure on Vishalgad"
+    },
+    {
+      "src": "/forts/gallery/vishalgad-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A101vishalgarh4.jpg",
+      "artist": "Pmohite",
+      "license": "CC BY-SA 3.0",
+      "title": "101vishalgarh4"
+    },
+    {
+      "src": "/forts/gallery/vishalgad-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A100_vishalgarh3.jpg",
+      "artist": "Pmohite",
+      "license": "CC BY-SA 3.0",
+      "title": "100 vishalgarh3"
+    }
+  ],
+  "ajinkyatara": [
+    {
+      "src": "/forts/gallery/ajinkyatara-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAjinkyatara_fort_and_Satara_city_from_National_Highway.jpg",
+      "artist": "Pratishkhedekar",
+      "license": "CC BY-SA 4.0",
+      "title": "Ajinkyatara fort and Satara city from National Highway"
+    },
+    {
+      "src": "/forts/gallery/ajinkyatara-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMain_Gateway%2C_Ajinkyatara_02.jpg",
+      "artist": "Pratishkhedekar",
+      "license": "CC BY-SA 4.0",
+      "title": "Main Gateway, Ajinkyatara 02"
+    },
+    {
+      "src": "/forts/gallery/ajinkyatara-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAjinkyatara_Fort_Satara.jpg",
+      "artist": "Phadke09",
+      "license": "CC BY-SA 4.0",
+      "title": "Ajinkyatara Fort Satara"
+    }
+  ],
+  "naldurg": [
+    {
+      "src": "/forts/gallery/naldurg-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ANaldurg_Fort_.jpg",
+      "artist": "Thisiszakir",
+      "license": "CC BY-SA 3.0",
+      "title": "Naldurg Fort "
+    },
+    {
+      "src": "/forts/gallery/naldurg-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATuljapur_Fort%2C_Maharashtra.jpg",
+      "artist": "vijay chennupati",
+      "license": "CC BY 2.0",
+      "title": "Tuljapur Fort, Maharashtra"
+    },
+    {
+      "src": "/forts/gallery/naldurg-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ANaldurg_fort%2CIndia.jpg",
+      "artist": "Talahab kazi",
+      "license": "CC BY-SA 3.0",
+      "title": "Naldurg fort,India"
+    }
+  ],
+  "ramsej": [
+    {
+      "src": "/forts/gallery/ramsej-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AOn_the_TOP_of_My_World.jpg",
+      "artist": "Priyankulkarni",
+      "license": "CC BY-SA 4.0",
+      "title": "On the TOP of My World"
+    }
+  ],
+  "kalsubai": [
+    {
+      "src": "/forts/gallery/kalsubai-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAmruteshwar_Temple.JPG",
+      "artist": "yogesh kurhe",
+      "license": "CC BY-SA 3.0",
+      "title": "Amruteshwar Temple"
+    },
+    {
+      "src": "/forts/gallery/kalsubai-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAlang_Madan_Kulang_from_Kalsubai_Maharashtra.JPG",
+      "artist": "Kul Patil",
+      "license": "CC BY-SA 3.0",
+      "title": "Alang Madan Kulang from Kalsubai Maharashtra"
+    },
+    {
+      "src": "/forts/gallery/kalsubai-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMighty_Alang_Madan_Kulang_Fort.jpg",
+      "artist": "Sandeep Bhattacharya",
+      "license": "CC BY-SA 4.0",
+      "title": "Mighty Alang Madan Kulang Fort"
+    }
+  ],
+  "salher": [
+    {
+      "src": "/forts/gallery/salher-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AStairs_at_Salher_Fort.jpg",
+      "artist": "Sushrut.bhore",
+      "license": "CC BY-SA 4.0",
+      "title": "Stairs at Salher Fort"
+    },
+    {
+      "src": "/forts/gallery/salher-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AStairs_of_Salher_Fort.jpg",
+      "artist": "Sushrut.bhore",
+      "license": "CC BY-SA 4.0",
+      "title": "Stairs of Salher Fort"
+    },
+    {
+      "src": "/forts/gallery/salher-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AView_of_Village_from_Salher_Fort.jpg",
+      "artist": "Sushrut.bhore",
+      "license": "CC BY-SA 4.0",
+      "title": "View of Village from Salher Fort"
+    }
+  ],
+  "dhodap": [
+    {
+      "src": "/forts/gallery/dhodap-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AView_of_Dhodap_from_Otur.jpg",
+      "artist": "Bhushan Kotakar",
+      "license": "CC BY-SA 3.0",
+      "title": "View of Dhodap from Otur"
+    },
+    {
+      "src": "/forts/gallery/dhodap-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADhodap_Fort.jpg",
+      "artist": "Sushrut.bhore",
+      "license": "CC BY-SA 4.0",
+      "title": "Dhodap Fort"
+    },
+    {
+      "src": "/forts/gallery/dhodap-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASunrise_from_Dhodap_Fort.jpg",
+      "artist": "Sushrut.bhore",
+      "license": "CC BY-SA 4.0",
+      "title": "Sunrise from Dhodap Fort"
+    }
+  ],
+  "alang": [
+    {
+      "src": "/forts/gallery/alang-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAlang_Madan_Kulang_from_Kalsubai_Maharashtra.JPG",
+      "artist": "Kul Patil",
+      "license": "CC BY-SA 3.0",
+      "title": "Alang Madan Kulang from Kalsubai Maharashtra"
+    },
+    {
+      "src": "/forts/gallery/alang-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMighty_Alang_Madan_Kulang_Fort.jpg",
+      "artist": "Sandeep Bhattacharya",
+      "license": "CC BY-SA 4.0",
+      "title": "Mighty Alang Madan Kulang Fort"
+    }
+  ]
+}

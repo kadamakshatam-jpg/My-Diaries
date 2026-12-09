@@ -1,0 +1,115 @@
+{
+  "raigad": {
+    "lat": 18.2335,
+    "lon": 73.4406,
+    "title": "Raigad Fort"
+  },
+  "rajgad": {
+    "lat": 18.2459862,
+    "lon": 73.6821929,
+    "title": "Rajgad"
+  },
+  "ratangad": {
+    "lat": 19.5,
+    "lon": 73.69,
+    "title": "Ratangad"
+  },
+  "pratapgad": {
+    "lat": 17.936224,
+    "lon": 73.577607,
+    "title": "Pratapgad"
+  },
+  "janjira": {
+    "lat": 18.299589,
+    "lon": 72.964425,
+    "title": "Murud-Janjira"
+  },
+  "panhala": null,
+  "shivneri": null,
+  "lohagad": {
+    "lat": 18.70888889,
+    "lon": 73.47666667,
+    "title": "Lohagad"
+  },
+  "sinhagad": {
+    "lat": 18.36566389,
+    "lon": 73.75526944,
+    "title": "Sinhagad"
+  },
+  "torna": {
+    "lat": 18.27607222,
+    "lon": 73.62271667,
+    "title": "Torna Fort"
+  },
+  "purandar": {
+    "lat": 18.28333333,
+    "lon": 73.98333333,
+    "title": "Purandar Fort"
+  },
+  "harishchandragad": {
+    "lat": 19.388239,
+    "lon": 73.77594,
+    "title": "Harishchandragad"
+  },
+  "rajmachi": {
+    "lat": 18.825799,
+    "lon": 73.3955267,
+    "title": "Rajmachi"
+  },
+  "tung": {
+    "lat": 18.660273,
+    "lon": 73.463142,
+    "title": "Tung Fort"
+  },
+  "tikona": null,
+  "korigad": {
+    "lat": 18.62027778,
+    "lon": 73.38555556,
+    "title": "Korigad"
+  },
+  "visapur": null,
+  "karnala": null,
+  "vijaydurg": null,
+  "sindhudurg": {
+    "lat": 16.043769,
+    "lon": 73.461416,
+    "title": "Sindhudurg Fort"
+  },
+  "kolaba": null,
+  "vasai": {
+    "lat": 19.33027778,
+    "lon": 72.815,
+    "title": "Fort Vasai"
+  },
+  "arnala": null,
+  "daulatabad": {
+    "lat": 19.942724,
+    "lon": 75.213164,
+    "title": "Daulatabad Fort"
+  },
+  "ahmednagar": {
+    "lat": 19.09480556,
+    "lon": 74.75547222,
+    "title": "Ahmednagar Fort"
+  },
+  "vishalgad": null,
+  "ajinkyatara": {
+    "lat": 17.67236111,
+    "lon": 73.99538889,
+    "title": "Ajinkyatara"
+  },
+  "naldurg": null,
+  "ramsej": null,
+  "kalsubai": {
+    "lat": 19.60111111,
+    "lon": 73.70916667,
+    "title": "Kalsubai"
+  },
+  "salher": null,
+  "dhodap": {
+    "lat": 20.38558333,
+    "lon": 74.03088889,
+    "title": "Dhodap"
+  },
+  "alang": null
+}
